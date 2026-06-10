@@ -1,4 +1,4 @@
-#  Kawaii Strawberry Cat Widget
+#  Cute Strawberry Cat Widget
 
 A cute desktop pet widget featuring an animated strawberry cat that lives on your screen! This adorable companion moves side to side and has an energy system to keep you engaged.
 
